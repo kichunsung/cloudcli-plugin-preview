@@ -1,0 +1,13 @@
+{
+  "name": "preview",
+  "displayName": "Preview",
+  "version": "1.0.0",
+  "description": "Local web preview panel for dev servers (Vite, Next, Nuxt, etc.).",
+  "author": "skc",
+  "icon": "icon.svg",
+  "type": "module",
+  "slot": "tab",
+  "entry": "index.js",
+  "server": "server.cjs",
+  "permissions": []
+}
